@@ -1,0 +1,362 @@
+body
+{
+    position: relative;
+    isolation: isolate;
+    background-color: #101827;
+}
+
+body::before
+{
+    content: "";
+    position: fixed;
+    inset: -15px;
+    background-image: url("images/background/b1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(6px) brightness(0.8);
+    z-index: -1;
+    pointer-events: none;
+}
+
+h1,h2
+{
+    border-collapse: collapse;
+    color: red;
+    text-align: center;
+    
+    
+}
+
+h1
+{
+    font-size: 3em;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+h2
+{
+    font-size: 2em;
+    margin-top: 3em;
+    margin-bottom: 1.5em;
+    
+}
+
+h2[id="apropos"]
+{
+    margin-top: 4.5em;
+   /*border: 1px solid black;*/
+}
+
+h2[id="etudes"]
+{
+    border: 1px solid black ;
+}
+
+h2[id="competences"]
+{
+    border: 1px solid black ;
+}
+
+h2[id="projets"]
+{
+    border: 1px solid black ;
+}
+
+h2[id="galerie"]
+{
+    border: 1px solid black ;
+}
+
+h2[id="contact"]
+{
+    border: 1px solid black ;
+}
+
+
+#tb1
+{
+    border-collapse: collapse;
+    border-radius: 15px;
+    text-align: center;
+    margin: auto;
+    background-color: beige;
+    
+    
+}
+
+
+
+#tb1 td
+{
+    border-collapse: collapse;
+    padding:1em;
+}
+
+#tb1 td a
+{
+    text-decoration: none;
+    color:black;
+    
+}
+
+#description
+{
+    background-color: beige;
+    border-radius: 10px;
+    margin-left: 2.5em;
+    margin-right: 2.5em;
+}
+
+#description p
+{
+    color:black;
+    font-size: 17px;
+    line-height: 2em;
+    padding: 2em;
+    column-count: 3;
+    column-gap: 3em;
+    
+    
+}
+
+
+
+div
+{
+    border-collapse: collapse;
+    /*border: 1px solid black;*/
+}
+
+
+
+/*****************************************************Section études********************************************************/
+#parcours
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.ecole 
+{
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.ecole h3 
+{
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+.ecole ul 
+{
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/*****************************************************Section Compétence !!********************************************************/
+
+#mescompetences
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.competence
+{
+    background-color: #1e293b;
+    color: white;
+    border: 1px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.competence h3
+{
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+.competence ul
+{
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.competence a
+{
+    color:yellow;
+    font-weight: bold;
+}
+
+/***********************Section Projets !!***********************/
+
+#mesprojets
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.projet
+{
+    border: 1px;
+    background-color: #1e293b;
+    color:white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.projet h3
+{
+    margin-top: 0;
+}
+
+.projet p
+{
+    line-height: 1.8;
+}
+
+.projet ul
+{
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.captures
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 10px;
+}
+
+.captures figure
+{
+    margin: 0;
+}
+
+.captures img
+{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.captures figcaption
+{
+    margin-top: 5px;
+    text-align: center;
+}
+
+.projet a
+{
+    color: yellow;
+    font-weight: bold;
+}
+
+.projet h3
+{
+   color: #38bdf8;
+    margin-top: 0;
+} 
+
+/***********************Section Galerie de Photos !!***********************/
+
+#mesphotos
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.photo
+{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.photo a
+{
+    display: block;
+}
+
+.photo img
+{
+    height: 180px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+}
+
+/***********************Section Contact !!***********************/
+
+#mescontacts
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.contact
+{
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.contact h3
+{
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+.contact h4
+{
+    color: #38bdf8;
+}
+
+.contact p
+{
+    line-height: 1.8;
+}
+
+.contact input,
+.contact textarea
+{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.contact textarea
+{
+    resize: vertical;
+}
+
+.contact input[type="submit"]
+{
+    width: auto;
+    cursor: pointer;
+}
+
+.contact a
+{
+    color: yellow;
+    font-weight: bold;
+}

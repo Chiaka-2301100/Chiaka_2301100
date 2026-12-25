@@ -39,6 +39,7 @@ h2
     font-size: 2em;
     margin-top: 3em;
     margin-bottom: 1.5em;
+    color:red;
     
 }
 
@@ -48,17 +49,17 @@ h2[id="apropos"]
    /*border: 1px solid black;*/
 }
 
-h2[id="etudes"]
+/*h2[id="etudes"]
 {
     border: 1px solid black ;
-}
+}*/
 
-h2[id="competences"]
+/*h2[id="competences"]
 {
     border: 1px solid black ;
-}
+}*/
 
-h2[id="projets"]
+/*h2[id="projets"]
 {
     border: 1px solid black ;
 }
@@ -71,15 +72,15 @@ h2[id="galerie"]
 h2[id="contact"]
 {
     border: 1px solid black ;
-}
+}*/
 
 
 #description
 {
     background-color: beige;
     border-radius: 10px;
-    margin-left: 2.5em;
-    margin-right: 2.5em;
+    margin-left: 1.5em;
+    margin-right: 1.5em;
 }
 
 #description p
@@ -135,16 +136,16 @@ div
 
 .ecole 
 {
-    background-color: #1e293b;
-    color: white;
-    border: 1px solid;
+    background-color:rgb(246, 246, 186);
+    color: black;
+    /*border: 1px solid;*/
     border-radius: 10px;
     padding: 20px;
 }
 
 .ecole h3 
 {
-    color: #38bdf8;
+    color: brown;
     margin-top: 0;
 }
 
@@ -166,8 +167,8 @@ div
 
 .competence
 {
-    background-color: #1e293b;
-    color: white;
+    background-color:rgb(246, 246, 186);
+    color: rgb(0, 0, 0);
     border: 1px;
     border-radius: 10px;
     padding: 20px;
@@ -175,7 +176,7 @@ div
 
 .competence h3
 {
-    color: #38bdf8;
+    color: brown;
     margin-top: 0;
 }
 
@@ -187,7 +188,7 @@ div
 
 .competence a
 {
-    color:yellow;
+    color:brown;
     font-weight: bold;
 }
 
@@ -204,8 +205,8 @@ div
 .projet
 {
     border: 1px;
-    background-color: #1e293b;
-    color:white;
+    background-color: rgb(246, 246, 186);
+    color:rgb(0, 0, 0);
     border-radius: 10px;
     padding: 20px;
 }
@@ -253,13 +254,13 @@ div
 
 .projet a
 {
-    color: yellow;
+    color: brown;
     font-weight: bold;
 }
 
 .projet h3
 {
-   color: #38bdf8;
+   color: brown;
     margin-top: 0;
 } 
 
@@ -275,7 +276,7 @@ div
 
 .photo
 {
-    border: 1px solid black;
+    /*border: 1px solid black;*/
     padding: 10px;
 }
 
@@ -306,22 +307,22 @@ div
 
 .contact
 {
-    background-color: #1e293b;
-    color: white;
-    border: 1px solid black;
+    background-color: rgb(246, 246, 186);
+    color: black;
+    /*border: 1px solid black;*/
     border-radius: 10px;
     padding: 20px;
 }
 
 .contact h3
 {
-    color: #38bdf8;
+    color: brown;
     margin-top: 0;
 }
 
 .contact h4
 {
-    color: #38bdf8;
+    color: brown;
 }
 
 .contact p
@@ -329,8 +330,7 @@ div
     line-height: 1.8;
 }
 
-.contact input,
-.contact textarea
+.contact input,.contact textarea
 {
     width: 100%;
     box-sizing: border-box;
@@ -351,6 +351,6 @@ div
 
 .contact a
 {
-    color: yellow;
+    color: brown;
     font-weight: bold;
 }

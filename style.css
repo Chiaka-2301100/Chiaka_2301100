@@ -74,32 +74,6 @@ h2[id="contact"]
 }
 
 
-#tb1
-{
-    border-collapse: collapse;
-    border-radius: 15px;
-    text-align: center;
-    margin: auto;
-    background-color: beige;
-    
-    
-}
-
-
-
-#tb1 td
-{
-    border-collapse: collapse;
-    padding:1em;
-}
-
-#tb1 td a
-{
-    text-decoration: none;
-    color:black;
-    
-}
-
 #description
 {
     background-color: beige;
@@ -113,11 +87,7 @@ h2[id="contact"]
     color:black;
     font-size: 17px;
     line-height: 2em;
-    padding: 2em;
-    column-count: 3;
-    column-gap: 3em;
-    
-    
+    padding: 2em; 
 }
 
 
@@ -126,6 +96,30 @@ div
 {
     border-collapse: collapse;
     /*border: 1px solid black;*/
+}
+
+/***********************Barre de navigation***********************/
+
+#navbar
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: auto;
+    background-color: beige;
+    border-radius: 15px;
+}
+
+#navbar a
+{
+    display: block;
+    padding: 1em;
+    text-decoration: underline;
+    color: black;
+    text-align: center;
 }
 
 
